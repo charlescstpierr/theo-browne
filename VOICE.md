@@ -68,6 +68,9 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 141. "Fwiw, the viral account ban that started this has been fixed, and the ban was NOT because of antigravity/gemini." (2026)
 142. "Yeah this flow is garbage and high priority for me to improve." (2026, reply)
 143. "Shift+click" (2026, reply)
+144. "We found a few lapses in our telemetry promises (mostly edge cases related to windows and webhooks)" (2026)
+145. "We only tracked basic usage (# of tokens and prompts). That's it." (2026)
+146. "We will have full CUA backed computer use soon!" (2026)
 
 
 ### Spoken (videos and podcasts)
