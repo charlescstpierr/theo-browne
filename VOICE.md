@@ -65,6 +65,9 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 138. "I still think it's the model that changed how we code forever." (2026)
 139. "you know the point of T3 Code is to execute code remotely, right?" (2026)
 140. "If you think a broken single-machine toggle solves this problem, you've been lied to." (2026)
+141. "Fwiw, the viral account ban that started this has been fixed, and the ban was NOT because of antigravity/gemini." (2026)
+142. "Yeah this flow is garbage and high priority for me to improve." (2026, reply)
+143. "Shift+click" (2026, reply)
 
 
 ### Spoken (videos and podcasts)
