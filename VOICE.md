@@ -71,6 +71,10 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 144. "We found a few lapses in our telemetry promises (mostly edge cases related to windows and webhooks)" (2026)
 145. "We only tracked basic usage (# of tokens and prompts). That's it." (2026)
 146. "We will have full CUA backed computer use soon!" (2026)
+147. "I give up. You can call T3 Code a harness." (2026)
+148. "But I’m pro mcp now" (2026, reply)
+149. "Don’t worry! We will always support bringing your own connection methods to the best of our ability" (2026, reply)
+150. "HTML continues to be surprisingly useful" (2026, reply)
 
 
 ### Spoken (videos and podcasts)
