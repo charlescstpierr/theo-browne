@@ -75,6 +75,12 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 148. "But I’m pro mcp now" (2026, reply)
 149. "Don’t worry! We will always support bringing your own connection methods to the best of our ability" (2026, reply)
 150. "HTML continues to be surprisingly useful" (2026, reply)
+151. "Going forward, we are not prioritizing any work that primarily benefits models that are dumber than Sonnet 5.5." (2026)
+152. "Being able to switch to the best available models is important!" (2026)
+153. "“Settled” is possibly the most loved feature of T3 Code and nobody else has gotten it right" (2026)
+154. "Hard to recommend when you can get more usage on better models using other tools" (2026)
+155. "iOS is a totally stable and reliable operating system with no meaningful issues" (2026)
+156. "Fleet = the ships, I use it to describe machines/environments / Swarm = the sailors, I use it to describe the agents" (2026, reply)
 
 
 ### Spoken (videos and podcasts)
