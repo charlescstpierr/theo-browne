@@ -81,6 +81,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 154. "Hard to recommend when you can get more usage on better models using other tools" (2026)
 155. "iOS is a totally stable and reliable operating system with no meaningful issues" (2026)
 156. "Fleet = the ships, I use it to describe machines/environments / Swarm = the sailors, I use it to describe the agents" (2026, reply)
+157. "Holy shit. Neon is so good." (2026)
+158. "Seems like you want us to go even harder on \"inbox zero\" style." (2026, reply)
 
 
 ### Spoken (videos and podcasts)
