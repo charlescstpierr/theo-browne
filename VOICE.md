@@ -205,3 +205,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 135. "To be fair you have exceptional taste in shitty tools" (2026, reply)
 136. "There is limited evidence that Nik can read" (2026, reply)
 137. "Respect 🫡" (2026, reply)
+138. "y'know what? I was unfair. This is cool and I support Andrej in making it." (2026)
+139. "Didn't realize MIT license had a \"no snark\" clause" (2026, reply)
+140. "idk man i just work here" (2026, reply)
+141. "Kinda wild that the labs who contributed most heavily to T3 Code are Deepmind and xAI  Bullish" (2026)
+
