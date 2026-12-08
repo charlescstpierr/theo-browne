@@ -133,6 +133,9 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 81. "In many ways, I'm becoming a diehard with open source." (2026)
 82. "I've been a big terminal nerd since before I even wrote code." (2026)
 165. "In a world where agents are more than happy to solve these types of absurdly long, complex, hairy tasks, it is irresponsible of us to not take more advantage of it." (2026)
+166. "We're not really programmers anymore. I think the best analogy for our role now is “gardener”." (2026)
+167. "Generally speaking, your agents should be able to figure out a project by reading the code. If they can't, your code sucks and should be fixed." (2026, reply)
+168. "Pushing your Claude auth to a random sandbox is a huge tos violation and I’m amazed so many alternatives just do that" (2026, reply)
 
 ### Written (blog)
 
