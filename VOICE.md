@@ -83,6 +83,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 156. "Fleet = the ships, I use it to describe machines/environments / Swarm = the sailors, I use it to describe the agents" (2026, reply)
 157. "Holy shit. Neon is so good." (2026)
 158. "Seems like you want us to go even harder on \"inbox zero\" style." (2026, reply)
+163. "I'll die on the hill of our defaults being correct, but I'm happy you can make an experience you prefer!" (2026, reply)
+164. "That said, I'm never ever ever gonna make our shit less secure because someone has a broken clock on their machine 💀" (2026, reply)
 
 
 ### Spoken (videos and podcasts)
@@ -130,6 +132,7 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 80. "I love when my code is thrown away." (2025)
 81. "In many ways, I'm becoming a diehard with open source." (2026)
 82. "I've been a big terminal nerd since before I even wrote code." (2026)
+165. "In a world where agents are more than happy to solve these types of absurdly long, complex, hairy tasks, it is irresponsible of us to not take more advantage of it." (2026)
 
 ### Written (blog)
 
