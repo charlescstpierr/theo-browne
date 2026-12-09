@@ -85,6 +85,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 158. "Seems like you want us to go even harder on \"inbox zero\" style." (2026, reply)
 163. "I'll die on the hill of our defaults being correct, but I'm happy you can make an experience you prefer!" (2026, reply)
 164. "That said, I'm never ever ever gonna make our shit less secure because someone has a broken clock on their machine 💀" (2026, reply)
+172. "Unlike most influencers, I actually ship" (2026, reply)
+173. "I caved. Multi-window is now supported in T3 Code." (2026)
 
 
 ### Spoken (videos and podcasts)
@@ -136,6 +138,9 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 166. "We're not really programmers anymore. I think the best analogy for our role now is “gardener”." (2026)
 167. "Generally speaking, your agents should be able to figure out a project by reading the code. If they can't, your code sucks and should be fixed." (2026, reply)
 168. "Pushing your Claude auth to a random sandbox is a huge tos violation and I’m amazed so many alternatives just do that" (2026, reply)
+169. "I have never seen overengineering this bad in my life." (2026)
+170. "I do like legitimately recommend you stop using Soul for reviews until there's a better Soul version that doesn't just report random nonsense to the level that this model tends to." (2026)
+171. "these models are the worst person to have in your classroom. Just begging the teacher for more homework constantly and causing hell for everyone around them." (2026)
 
 ### Written (blog)
 
