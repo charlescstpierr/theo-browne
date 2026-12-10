@@ -87,6 +87,10 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 164. "That said, I'm never ever ever gonna make our shit less secure because someone has a broken clock on their machine 💀" (2026, reply)
 172. "Unlike most influencers, I actually ship" (2026, reply)
 173. "I caved. Multi-window is now supported in T3 Code." (2026)
+174. "It's true. I'm addicted to Neon." (2026)
+175. "I want to have the problem before I fix the problem" (2026, reply)
+176. "I'm not quiet. I was wrong. I didn't think they had it in them." (2026, reply)
+177. "y'all will complain about literally anything" (2026, reply)
 
 
 ### Spoken (videos and podcasts)
