@@ -91,6 +91,12 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 175. "I want to have the problem before I fix the problem" (2026, reply)
 176. "I'm not quiet. I was wrong. I didn't think they had it in them." (2026, reply)
 177. "y'all will complain about literally anything" (2026, reply)
+178. "Get over it and give the agents everything" (2026, reply)
+179. "Using local models to code is straight up stupid and a failure of basic resource allocation." (2026, reply)
+180. "There’s no “right way”, just a lot of wrong ones" (2026, reply)
+181. "Really don't want to argue on this when I know I'm right." (2026, reply)
+182. "Just take the L on this model line. It’s much easier that way" (2026, reply)
+183. "I've always loved coding. Surprisingly, having more fun with it now than ever before" (2026)
 
 
 ### Spoken (videos and podcasts)
