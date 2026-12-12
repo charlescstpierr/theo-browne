@@ -233,3 +233,6 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 
 184. "Astra likes bells. I told it to stop putting them in my games. I felt bad restricting it, so I gave it an outlet." (2026)
 185. "Anthropic is now in 3rd place.  Wild." (2026)
+186. "GPT-6.3 Astra is, by far, the best model I have ever used. The only thing they did wrong here was name it GPT-6.3." (2026)
+187. "I do not give a single flying fuck what the benchmarks say anymore. GPT-6.3 Astra is borderline AGI to me." (2026)
+188. "I dislike that every program devs use is being turned into an IDE" (2026)
