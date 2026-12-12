@@ -231,3 +231,5 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 161. "idk man i just work here" (2026, reply)
 162. "Kinda wild that the labs who contributed most heavily to T3 Code are Deepmind and xAI  Bullish" (2026)
 
+184. "Astra likes bells. I told it to stop putting them in my games. I felt bad restricting it, so I gave it an outlet." (2026)
+185. "Anthropic is now in 3rd place.  Wild." (2026)
