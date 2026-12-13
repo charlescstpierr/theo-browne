@@ -239,3 +239,5 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 189. "I don't think people understand just how terrible SSH is for TUIs." (2026)
 190. "Just saw someone raw dogging Claude Code in a terminal like it was 2025 still" (2026)
 191. "First time in weeks that I got to just sit at my desk and build shit all day. Almost forgot how much I love this" (2026)
+192. "our priority is making the best coding app of all fucking time. Free and open source is at the core of that." (2026)
+193. "Increasingly feel like we need to remove the damn mcp server warnings because I swear NONE of you will EVER fix your broken auth" (2026)
