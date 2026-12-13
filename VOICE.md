@@ -236,3 +236,6 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 186. "GPT-6.3 Astra is, by far, the best model I have ever used. The only thing they did wrong here was name it GPT-6.3." (2026)
 187. "I do not give a single flying fuck what the benchmarks say anymore. GPT-6.3 Astra is borderline AGI to me." (2026)
 188. "I dislike that every program devs use is being turned into an IDE" (2026)
+189. "I don't think people understand just how terrible SSH is for TUIs." (2026)
+190. "Just saw someone raw dogging Claude Code in a terminal like it was 2025 still" (2026)
+191. "First time in weeks that I got to just sit at my desk and build shit all day. Almost forgot how much I love this" (2026)
