@@ -241,3 +241,7 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 191. "First time in weeks that I got to just sit at my desk and build shit all day. Almost forgot how much I love this" (2026)
 192. "our priority is making the best coding app of all fucking time. Free and open source is at the core of that." (2026)
 193. "Increasingly feel like we need to remove the damn mcp server warnings because I swear NONE of you will EVER fix your broken auth" (2026)
+194. "SSH the protocol is good! SSH as a command you run to connect to your remote agents is, generally, very not good." (2026, reply)
+195. "2026 will be remembered as the year we stopped reading code" (2026)
+196. "Ask your damn agent, I’m not adding more buttons for bad developers" (2026, reply)
+197. "I try to only get spicy like this when one side is so wrong that it is damaging our ability to have meaningful conversations" (2026, reply)
