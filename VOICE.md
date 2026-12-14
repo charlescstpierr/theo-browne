@@ -245,3 +245,4 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 195. "2026 will be remembered as the year we stopped reading code" (2026)
 196. "Ask your damn agent, I’m not adding more buttons for bad developers" (2026, reply)
 197. "I try to only get spicy like this when one side is so wrong that it is damaging our ability to have meaningful conversations" (2026, reply)
+198. "There are so many easier and scarier ways we can (and will) all get pwn’d. A plaintext instruction change is not worth worrying about" (2026)
