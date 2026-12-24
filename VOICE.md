@@ -246,3 +246,11 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 196. "Ask your damn agent, I’m not adding more buttons for bad developers" (2026, reply)
 197. "I try to only get spicy like this when one side is so wrong that it is damaging our ability to have meaningful conversations" (2026, reply)
 198. "There are so many easier and scarier ways we can (and will) all get pwn’d. A plaintext instruction change is not worth worrying about" (2026)
+
+199. "If you think your code is better than agents for the majority of work, you will be unemployed in 6 months." (2026)
+200. "We’re not special. We just care too much." (2026)
+201. "I’d rather be right than well liked" (2026, reply)
+202. "But for now, staying on top means actually knowing what the fuck you're doing." (2026)
+203. "I try to not shill it too hard on the channel cuz I want to really just talk about what is and isn't working in the AI dev space." (2026, video)
+204. "Protecting your attention is more important than ever, and I hope that the things I'm showing here help you do exactly that." (2026, video)
+205. "Take the lessons from this, not the markdown files." (2026, video)
