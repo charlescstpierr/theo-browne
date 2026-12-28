@@ -84,6 +84,8 @@ Written as my positions.
 - Edge (moved): in April 2023 I was moving off Lambda to the edge runtime. By November 2023: we never succeeded in moving data to the edge, so compute shouldn't all move there either. [O8k, O29v]
 - April 2023: SQL is still the best standard and isn't going anywhere (PlanetScale was my DB then). By 2025 I'd moved away from SQL to Convex. [O30k, O8g]
 - Between services, use gRPC or HTTP JSON, not tRPC or GraphQL; tech is built for specific jobs (2022). Images: I generally go with WebP (2024). [O30l, O30q]
+- After a T3 Connect outage caused by gradual DB load without proper alerting, cut load by 80%, added alerting, and built a service-health status page. (2026) [O42af]
+- Won't drop authentication for T3 Connect pairing because shared tailnets need proof of who is connecting; requiring QR code scans for every device upset users too much. (2026) [O42ag]
 
 ## Languages
 - Go: in 2024 I said it's not a bad language, it's a badly designed one, and it made me feel like a monkey, not an engineer. But that January I'd also posted "Starting to see why people like Go so much..." Both are on the record. [O9, O9b]
@@ -179,6 +181,9 @@ Written as my positions.
 - JSON prompting is stupid and bad (Nov 2025). AI browsers aren't that useful (Dec 2025). [O29w, O29c]
 - November 2026: software will get more stable overall thanks to AI. That sits next to my earlier take that software sucks right now because of rotting codebases and too few engineers, not because of AI. [O28m, O27g]
 - Agent-facing product features got viable recently. T3 Code shipped in-app UI customization you can ask an agent to do; I would have been way too nervous to merge that six months ago, because agents could only really take advantage of it as of a few months ago. A nontechnical friend on stable even had her agent clone the source and move her onto a fork of a nightly-only feature. [O28n, O28o]
+- Moving T3 Code users off "Sign in with ChatGPT" to the Codex CLI because the built-in sign-in path isn't well supported. (2026) [O42ad]
+- Don't spend all your time iterating on your AI tool instead of building with it; T3 Code shines when you have multiple subscriptions or computers and real work to ship. (2026) [O42ae]
+- On Anthropic's Dec 2026 Opus 5.6 blocks on LLM pre-training research: calls it "more understandable than most people are making it out to be" given recursive self-improvement (RSI) risk—one slip-up leaking compute multipliers or weights could be severe, and public benchmarks don't measure dangerous model-training capability—while questioning the inconsistency of running models on external compute and admitting nobody has a clear solution. (2026, video) [O42ah]
 
 ## Learning, careers, creators
 - You learn to code the way you learn to skateboard: by hitting the ground over and over. Career growth doesn't stop because you picked the wrong tech; it stops when you lose the energy to push through the hard parts. [O14, O14b]

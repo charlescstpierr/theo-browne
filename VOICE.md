@@ -164,6 +164,13 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 221. "Why lie, on Christmas of all days?" (2026, reply)
 222. "Here's mine. Don't mock me too hard for the token spend 💀" (2026)
 
+238. "Spent a bit too much time getting a status page up for T3 Connect that actually checks on service health." (2026)
+239. "You're spending all your time iterating on your tool and not enough time just building with it." (2026, reply)
+240. "I know a lot of people with both a Netflix and HBO subscription 🤷" (2026, reply)
+241. "Can we reinvent literally everything to make things slightly harder for you? Yeah, but I'm not going to" (2026, reply)
+242. "I used claude over ssh during this, you have no idea how livid I am lol" (2026, reply)
+243. "2026 was the year of (Arch) Linux" (2026)
+244. "We have pop out threads, real ultrawide users aren't expecting apps to handle all their weird use cases and instead organize windows themselves (believe me I'd know)" (2026, reply)
 
 ### Spoken (videos and podcasts)
 
@@ -239,6 +246,9 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 204. "Protecting your attention is more important than ever, and I hope that the things I'm showing here help you do exactly that." (2026, video)
 205. "Take the lessons from this, not the markdown files." (2026, video)
 212. "And until next time, go on a fun slop audit." (2026, video)
+245. "Yeah, we're back to anthropic being anthropic." (2026, video)
+246. "I am thankful it is not my job to make any of these decisions and I could just sit here and talk about them because it doesn't feel like there's any clear right option." (2026, video)
+247. "And until next time, please don't prompt a bomb." (2026, video)
 
 ### Written (blog)
 
