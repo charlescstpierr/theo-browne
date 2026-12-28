@@ -171,6 +171,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 242. "I used claude over ssh during this, you have no idea how livid I am lol" (2026, reply)
 243. "2026 was the year of (Arch) Linux" (2026)
 244. "We have pop out threads, real ultrawide users aren't expecting apps to handle all their weird use cases and instead organize windows themselves (believe me I'd know)" (2026, reply)
+248. "Not trivial. We will build it but it will take a bit to get right." (2026, reply)
+249. "Prioritizes the different “tab buttons” too much. Those aren’t interacted with a lot so giving them so much space doesn’t make sense" (2026, reply)
 
 ### Spoken (videos and podcasts)
 
