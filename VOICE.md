@@ -179,7 +179,14 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 253. "Okay WHO LINKED AN ISSUE ABOUT PLAN MODE??" (2026)
 254. "Sorry Mistral fans, these guys are impossible to work with still." (2026)
 255. "To be fair, all code is slop now (mine included!)" (2026, reply)
-256. "I guess now is a better time than ever to announce that we’ve broken one million users!" (2026)
+256. "I guess more is a better time than ever to announce that we’ve broken one million users!" (2026)
+259. "If you feel like you're falling behind, remember that most devs still barely even understand what tokens are" (2026)
+260. "Bad news to all the new T3 Code users: everything else is going to feel slow and unreliable now." (2026)
+261. "Stock codex used ~10k tokens per task. We used ~11k. Bean counters beware!" (2026)
+262. "Wait shit that was our moat" (2026, reply)
+263. "I hate the anti-Apple hivemind so badly and never want to appease them." (2026, reply)
+264. "Copyright laws in the US are so comically absurd that all the labs have been doing shit like this that makes their models and their products objectively worse." (2026)
+265. "I'm assuming people want the apps to be good" (2026, reply)
 
 ### Spoken (videos and podcasts)
 
