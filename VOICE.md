@@ -173,6 +173,13 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 244. "We have pop out threads, real ultrawide users aren't expecting apps to handle all their weird use cases and instead organize windows themselves (believe me I'd know)" (2026, reply)
 248. "Not trivial. We will build it but it will take a bit to get right." (2026, reply)
 249. "Prioritizes the different “tab buttons” too much. Those aren’t interacted with a lot so giving them so much space doesn’t make sense" (2026, reply)
+250. "We aren’t merging 9k lines of slop in the most sensitive area of the codebase for a set of models that are dumber than Sonnet." (2026, reply)
+251. "I will start a war with whatever provider cuts off harness integration, don’t worry" (2026, reply)
+252. "Model hierarchies are overrated. Real teams don’t work this way either." (2026, reply)
+253. "Okay WHO LINKED AN ISSUE ABOUT PLAN MODE??" (2026)
+254. "Sorry Mistral fans, these guys are impossible to work with still." (2026)
+255. "To be fair, all code is slop now (mine included!)" (2026, reply)
+256. "I guess now is a better time than ever to announce that we’ve broken one million users!" (2026)
 
 ### Spoken (videos and podcasts)
 
@@ -251,6 +258,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 245. "Yeah, we're back to anthropic being anthropic." (2026, video)
 246. "I am thankful it is not my job to make any of these decisions and I could just sit here and talk about them because it doesn't feel like there's any clear right option." (2026, video)
 247. "And until next time, please don't prompt a bomb." (2026, video)
+257. "SSH is a great protocol. It is a terrible way to do coding with agents." (2026, video)
+258. "And until next time, seriously, stop using SSH." (2026, video)
 
 ### Written (blog)
 
