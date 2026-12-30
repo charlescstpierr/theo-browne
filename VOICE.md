@@ -189,6 +189,7 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 265. "I'm assuming people want the apps to be good" (2026, reply)
 266. "There is no moat. Just build good shit." (2026)
 267. "You don’t make great software by tolerating bad technology :)" (2026, reply)
+270. "I trimmed over 15 seconds from the start of this video. It took that long for the connection to form lmao" (2026)
 
 ### Spoken (videos and podcasts)
 

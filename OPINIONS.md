@@ -107,7 +107,7 @@ Written as my positions.
 - No Easter eggs in open-source software. Defying your users' expectations isn't fine even as a joke (2023). [O29t]
 - April 2026: I still believe open source is the best thing for most businesses, and I hate seeing a great project go closed. [O27t]
 - Nov 2026: open source is still open source even if a trillion-dollar company uses it. Forking T3 Code is fine; calling the fork "T3 Code" or branding it as official is not — the license covers the source, not the trademark. [O33b, O33f]
-- Dec 29 2026 (open source security): Rejecting open source software because you are too lazy to check its code makes no sense to me. T3 Code is open source, with over 2,000 contributors and people doing security audits every day. [O42au]
+- Dec 29 2026 (open source security): Writing off open source software because you're too lazy to check the code is a noob move. T3 Code is open source, with over 2,000 contributors and people doing security audits every day. [O42au]
 
 ## How I maintain repos (from my own GitHub comments)
 - Keep one obvious path. I closed a big, nearly finished PR in favor of a single, centralized `satisfies` path, and I push back late if I'm not sure we need something. Docs intros show the simplest possible syntax on purpose. [O15b, O15c, O15]
@@ -198,9 +198,10 @@ Written as my positions.
 - Dec 28 2026 (copyright and model quality): Copyright laws in the US are so comically absurd that the labs keep doing things, like Claude's heavy copyright system prompt, that make their models and products objectively worse. It reminds me of how DRM slows games down, but inverted. [O42ar]
 - Dec 29 2026 (T3 Code speed, Grok Bot): You can use T3 Code and all your subs via Grok Bot through MCP; it takes about 4 clicks to set up. Once you use T3 Code, everything else is going to feel slow and unreliable, though VS Code still felt snappy on a plane. Usage resets are a good time to run my long prompts that can run for 24 hours and fix up a codebase. [O42as]
 - Dec 29 2026 (companion models and safeguards): GPT-4o did damage to mentally ill people, and I'm thankful OpenAI's safeguards are working much better now. [O42av]
-- Dec 29 2026 (agent-to-agent prompts): As of December 23, 2026, most prompts sent in T3 Code come from agents, not humans. [O42aw]
+- Dec 29 2026 (agent-to-agent prompts): As of December 23, 2026, most prompts sent in T3 Code come from agents, not humans. T3 Code processed over 1.5 quadrillion tokens in December so far. [O42aw]
 - Dec 29 2026 (agents being too cautious, video "Claude gave up. I didn't."): Agents kept proposing conservative compression when I wanted to cut T3 Code's database size; deleting old tool-call history worked much better. Models can be overly precautious both in storing data and in deleting it. When an agent resists, measure actual usage: the data persuades agents and people alike. Agents also benefit from sandbox copies of data to experiment on, and vague requests for performance wins often turn up changes that don't matter much. [O42ax]
 - Dec 29 2026 (reviewing agent changes): You probably shouldn't read every line of every change now, but you should understand what is changing and what could break. Opus in particular has been struggling to judge how important each issue is, treating trivial and critical review points alike. Risky early changes go behind a Labs flag; storage maintenance is my job as maintainer, not something users should have to think about. [O42ay]
+- Dec 29–30 2026 (my machines, T3 Connect pricing, acquihire): I run ~20 machines, with at least 10 going hard at all times just to stay on top of T3 Code bug reports, PRs and multi-platform testing, including 5 Macs just for the iOS simulators. If the 13" Air had a 120Hz display, it would probably be my daily driver by now. The T3 Connect device limit pricing was a quick bandaid so we didn't have to set up new payment infra or overhaul Connect; I have plans to make it cheaper, but it's hard to prioritize with everything else. I think we have too many users for an acquihire now. [O42az]
 
 
 ## Learning, careers, creators
