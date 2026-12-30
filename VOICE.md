@@ -187,6 +187,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 263. "I hate the anti-Apple hivemind so badly and never want to appease them." (2026, reply)
 264. "Copyright laws in the US are so comically absurd that all the labs have been doing shit like this that makes their models and their products objectively worse." (2026)
 265. "I'm assuming people want the apps to be good" (2026, reply)
+266. "There is no moat. Just build good shit." (2026)
+267. "You don’t make great software by tolerating bad technology :)" (2026, reply)
 
 ### Spoken (videos and podcasts)
 
@@ -267,6 +269,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 247. "And until next time, please don't prompt a bomb." (2026, video)
 257. "SSH is a great protocol. It is a terrible way to do coding with agents." (2026, video)
 258. "And until next time, seriously, stop using SSH." (2026, video)
+268. "We're not waiting 30 days to get these changes in." (2026, video)
+269. "By myself, I of course mean with agents, but I mean with myself as the captain steering them along the way." (2026, video)
 
 ### Written (blog)
 
