@@ -190,6 +190,10 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 266. "There is no moat. Just build good shit." (2026)
 267. "You don’t make great software by tolerating bad technology :)" (2026, reply)
 270. "I trimmed over 15 seconds from the start of this video. It took that long for the connection to form lmao" (2026)
+271. "PWAs are shit and I’m tired of people suggesting them as a serious option when we’ve spent a year building an incredible native app" (2026, reply)
+272. "Agent “memory” and history features are largely a negative in both Claude Code and Codex." (2026)
+273. "You spend too much time configuring and not enough building :)" (2026, reply)
+274. "RIGHT AT THE BUZZER. WE ARE SAFE! T3 Code is once again APPROVED on the App Store!" (2026)
 
 ### Spoken (videos and podcasts)
 
