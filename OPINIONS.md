@@ -286,3 +286,5 @@ Written as my positions.
 - Dec 30 2026 (agent memory and history): Agent "memory" and history features are largely a negative in both Claude Code and Codex. I turned them both off months ago and I've never missed them. [O42bb]
 - Dec 30 2026 (configuration vs building, harnesses): You spend too much time configuring and not enough building. Think less about the config and more about getting real work done. T3 Code uses the official harnesses. Astra made Codex subscriptions worthy again. [O42bc]
 - Dec 30 2026 (bigots): Bad people tend to have more than one bad view. [O42bd]
+- Dec 31 2026 (no own subscriptions in T3 Code): We don't sell our own subs in T3 Code because it would be foolish to compete with the insane usage you get out of the official Claude, Codex and Gemini plans. The $200 Devin plan gets you less usage than the $20 Claude plan. [O42be]
+- Dec 31 2026 (T3 Code popularity vs my audience): T3 Code is not popular only because I have a large audience; it's popular despite half of our users hating my guts. [O42bf]

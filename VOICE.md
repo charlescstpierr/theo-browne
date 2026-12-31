@@ -194,6 +194,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 272. "Agent “memory” and history features are largely a negative in both Claude Code and Codex." (2026)
 273. "You spend too much time configuring and not enough building :)" (2026, reply)
 274. "RIGHT AT THE BUZZER. WE ARE SAFE! T3 Code is once again APPROVED on the App Store!" (2026)
+275. "Foolish to compete with the insane usage you get out of the official Claude, Codex and Gemini plans." (2026)
+276. "Nope, T3 Code is popular despite half of our users hating my guts 🫡" (2026)
 
 ### Spoken (videos and podcasts)
 
