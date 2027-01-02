@@ -205,13 +205,10 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 285. "Try t3 code for 3 days. Give it a real shot. If you don’t like it, I’ll pay you $200 for one of your AI subs." (2026, reply) [V285]
 
 286. "Grok 5 medium, high and max feel like 3 different models" (2027) [V286]
-287. "I’ve never in my life been so confident that someone’s about to release the worst piece of closed source slop in my entire life" (2027, reply) [V287]
-288. "The garbage might be coming from inside the room" (2027, reply) [V288]
 289. "I’m about to get so fucked up on NAND yall are not ready" (2027) [V289]
 290. "If your argument for running local models on your own hardware is "privacy", "fun" or "lack of gatekeeping", I fully support you.
 
 If your argument is cost savings, you are genuinely just kinda stupid." (2027) [V290]
-291. "I’ve read more code in the past month than you have written by hand over your entire career" (2027, reply) [V291]
 292. "Never had a model this good at understanding intent and recognizing gaps in how other models drifted from it." (2027) [V292]
 293. "I thought about how much time people were spending waiting for threads to load and it made me feel sick." (2027, reply) [V293]
 
