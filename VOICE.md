@@ -196,6 +196,24 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 274. "RIGHT AT THE BUZZER. WE ARE SAFE! T3 Code is once again APPROVED on the App Store!" (2026)
 275. "Foolish to compete with the insane usage you get out of the official Claude, Codex and Gemini plans." (2026)
 276. "Nope, T3 Code is popular despite half of our users hating my guts 🫡" (2026)
+277. "Opus 5.6 is so smart but it makes the dumbest fucking mistakes sometimes." (2027) [V277]
+278. "Yet, for some reason, I am still picking it as my default 🤷" (2027) [V278]
+279. "Capy Captains are current gold standard for orchestrating a lot of threads I won't lie" (2027) [V279]
+280. "t3os is here. It's possibly the worst os ever made." (2026) [V280]
+281. "I was a beta tester." / "It's a good model." / "More soon :)" (2026) [V281]
+282. "I was wrong" / "It's 4x to 15x on phones with really shitty processors" (2027, reply) [V282]
+285. "Try t3 code for 3 days. Give it a real shot. If you don’t like it, I’ll pay you $200 for one of your AI subs." (2026, reply) [V285]
+
+286. "Grok 5 medium, high and max feel like 3 different models" (2027) [V286]
+287. "I’ve never in my life been so confident that someone’s about to release the worst piece of closed source slop in my entire life" (2027, reply) [V287]
+288. "The garbage might be coming from inside the room" (2027, reply) [V288]
+289. "I’m about to get so fucked up on NAND yall are not ready" (2027) [V289]
+290. "If your argument for running local models on your own hardware is "privacy", "fun" or "lack of gatekeeping", I fully support you.
+
+If your argument is cost savings, you are genuinely just kinda stupid." (2027) [V290]
+291. "I’ve read more code in the past month than you have written by hand over your entire career" (2027, reply) [V291]
+292. "Never had a model this good at understanding intent and recognizing gaps in how other models drifted from it." (2027) [V292]
+293. "I thought about how much time people were spending waiting for threads to load and it made me feel sick." (2027, reply) [V293]
 
 ### Spoken (videos and podcasts)
 
@@ -278,6 +296,8 @@ Copied exactly from sources. Spoken ones come from captions or transcripts. Numb
 258. "And until next time, seriously, stop using SSH." (2026, video)
 268. "We're not waiting 30 days to get these changes in." (2026, video)
 269. "By myself, I of course mean with agents, but I mean with myself as the captain steering them along the way." (2026, video)
+283. "I don't think you all understand just how shitty Mac OS is for working with agents." (2026, video) [V283]
+284. "And until next time, build your own OS." (2026, video) [V284]
 
 ### Written (blog)
 
